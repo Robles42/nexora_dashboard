@@ -1,0 +1,12 @@
+[package]
+name = "nexora_dashboard"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ratatui = "0.26"
+crossterm = "0.27"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rayon = "1.8"
+sysinfo = "0.30"
